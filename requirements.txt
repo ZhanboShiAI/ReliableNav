@@ -1,0 +1,8 @@
+# for ReliableNav
+open3d
+openai
+
+# for GLEE
+timm
+einops
+transformers==4.36.0
