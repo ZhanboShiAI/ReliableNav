@@ -107,9 +107,7 @@ Below we show some example commands for evaluating ReliableNav for the VLN-CE ta
 ```
 python run.py --exp-config src/config/r2r_baselines/test.yaml --run-type eval
 ```
-The above command will reproduce the ablation results using the inputs and ouputs of OpenAI GPT-4o for 100 episodes from the validation unseen split of the R2R-CE dataset. 
-
-To retest ReliableNav, you can modify the "test.yaml" file. First, put your OpenAI API key under LLM.OPENAI_API_KEY. Then set the LOG.CLEAN to True. Now you can run the above command to retest ReliableNav. You can also use other versions of GPT by modifying the LLM.GPT_MODEL in config file. In addition, you can use other LLM APIs (e.g., Gemini, Qwen) by creating inherited class of **PromptHandler** in [llm_handler.py](./src/llm/llm_handler.py), as shown in the [gpt_hander.py](./src/llm/gpt_handler.py). 
+To test ReliableNav, you can modify the "test.yaml" file. First, put your OpenAI API key under LLM.OPENAI_API_KEY. Then you can run the above command to retest ReliableNav. You can also use other versions of GPT by modifying the LLM.GPT_MODEL in config file. In addition, you can use other LLM APIs (e.g., Gemini, Qwen) by creating inherited class of **PromptHandler** in [llm_handler.py](./src/llm/llm_handler.py), as shown in the [gpt_hander.py](./src/llm/gpt_handler.py). Set the LOG.CLEAN in .yaml file to True will rerun the LLM-planning process.
 
 ## License
 As a training-free model, the codebase of this porject is CC-BY-4.0 licensed, as found in the [LICENSE](./LICENSE) file. The Matterport3D dataset is under [CC-BY-NC-SA 3.0 US](https://creativecommons.org/licenses/by-nc-sa/3.0/us/) license with [Matterport3D Terms of Use](http://kaldir.vc.in.tum.de/matterport/MP_TOS.pdf). 
